@@ -1,0 +1,18 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+
+# Conda / env
+.conda/
+.env
+
+# Generated datasets / outputs (do not upload images/labels)
+datasets/**
+!datasets/**/.gitkeep
+outputs/**
+!outputs/**/.gitkeep
+
+
