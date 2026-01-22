@@ -9,6 +9,10 @@ __pycache__/
 .conda/
 .env
 
+# Data files (images and labels) - keep folder structure
+data/**/*.jpg
+data/**/*.xml
+
 # Generated datasets / outputs (do not upload images/labels)
 datasets/**
 !datasets/**/.gitkeep
