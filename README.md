@@ -7,8 +7,6 @@
 - `tools/`: VOC(XML) → YOLO(TXT) 변환, YOLO 데이터셋 생성, 라벨 검증 스크립트
 - `environment.yml`: conda 환경 스펙
 
-> 데이터는 `.gitignore`로 제외되어 업로드되지 않습니다.
-
 ### 사용법
 
 `tools/README.md` 참고
